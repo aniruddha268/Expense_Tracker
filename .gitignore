@@ -1,6 +1,18 @@
-# Dependencies
+# Node modules
 node_modules/
 
-# Environment variables
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.pytest_cache/
+
+# React Native / Expo
+.expo/
+dist/
+
+# Environment variables and secrets
 .env
 app/config.py
